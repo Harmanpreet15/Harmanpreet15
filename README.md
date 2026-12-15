@@ -13,15 +13,6 @@ Interested in machine learning, full-stack development and building useful softw
 
 I learn best by building. I apply what I study in AI/ML and software engineering by shipping small, complete projects, from data preprocessing and model training to APIs and user interfaces.
 
-I am currently looking for **software development and AI/ML internships**, and I am open to hackathons and open-source collaboration.
-
-## Education
-
-| | |
-|:--|:--|
-| **Degree** | B.Tech in Computer Science Engineering (Artificial Intelligence & Machine Learning) |
-| **University** | Chitkara University, India |
-| **CGPA** | 9.42 / 10 |
 
 ## Skills
 
@@ -35,6 +26,9 @@ I am currently looking for **software development and AI/ML internships**, and I
 | **Databases** | `MongoDB` `MySQL` `SQLite` |
 | **Tools** | `Git` `GitHub` `VS Code` `Postman` |
 | **Core CS** | `Data Structures & Algorithms` `OOP` `Database Design` |
+
+## Certificates
+ Azure (AI-900, DP-900, AZ-900) · Power BI (PL-300)
 
 ## Projects
 

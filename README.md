@@ -6,7 +6,6 @@ Interested in machine learning, full-stack development and building useful softw
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-374151?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harmanpreetkaur-aiml/)
 [![Email](https://img.shields.io/badge/Email-Contact-374151?style=flat-square&logo=gmail&logoColor=white)](mailto:harmandhaliwall147@gmail.com)
 [![LeetCode](https://img.shields.io/badge/LeetCode-harman__06-374151?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/harman_06/)
-[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-harmannn-374151?style=flat-square&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/profile/harmannn)
 
 ---
 
@@ -34,7 +33,7 @@ I am currently looking for **software development and AI/ML internships**, and I
 | **Frontend** | `React` `HTML` `CSS` `Bootstrap` |
 | **Backend** | `FastAPI` `Django` `Flask` `Node.js` `Express` `REST APIs` |
 | **Databases** | `MongoDB` `MySQL` `SQLite` |
-| **Tools** | `Git` `GitHub` `VS Code` `Postman` `Linux` |
+| **Tools** | `Git` `GitHub` `VS Code` `Postman` |
 | **Core CS** | `Data Structures & Algorithms` `OOP` `Database Design` |
 
 ## Projects
@@ -54,7 +53,7 @@ More work is available on my [repositories page](https://github.com/Harmanpreet1
 - Practising Data Structures and Algorithms in Java
 - Deepening my machine learning and data analytics skills
 - Learning backend development and REST API design
-- Building Pebble and improving StockIt
+- Building new Projects
 
 ## Get in Touch
 

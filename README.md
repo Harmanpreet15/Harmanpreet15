@@ -1,7 +1,7 @@
 # Harmanpreet Kaur
 
 **B.Tech Computer Science Engineering (AI & ML) student at Chitkara University**
-Interested in machine learning, full-stack development and building useful software.
+Interested in Machine learning, Full-stack development and building useful software.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-374151?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harmanpreetkaur-aiml/)
 [![Email](https://img.shields.io/badge/Email-Contact-374151?style=flat-square&logo=gmail&logoColor=white)](mailto:harmandhaliwall147@gmail.com)
